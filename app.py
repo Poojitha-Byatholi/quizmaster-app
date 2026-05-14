@@ -14,7 +14,10 @@ st.set_page_config(
     layout="centered"
 )
 
-st.title("📚 QuizMaster")
+st.markdown(
+    "<h1 style='text-align: center; margin-top: 10px;'>📚 QuizMaster</h1>",
+    unsafe_allow_html=True
+)
 
 # -----------------------------
 # Initialize Session State
@@ -435,22 +438,28 @@ elif st.session_state.step == "teacher_dashboard":
 # -----------------------------
 st.markdown("""
 <style>
+
+/* Main container */
 .block-container {
     max-width: 900px;
-    padding-top: 1.5rem;
+    padding-top: 2rem;
     padding-bottom: 2rem;
 }
 
+/* Mobile Responsive */
 @media (max-width: 768px) {
+
     .block-container {
-        padding-left: 1rem;
-        padding-right: 1rem;
-        padding-top: 1rem;
+        padding-top: 1rem !important;
+        padding-left: 1rem !important;
+        padding-right: 1rem !important;
     }
 
     h1 {
         font-size: 2rem !important;
-        text-align: center;
+        text-align: center !important;
+        margin-top: 0 !important;
+        padding-top: 0 !important;
     }
 
     h2, h3 {
@@ -465,21 +474,25 @@ st.markdown("""
         width: 100% !important;
         min-height: 48px !important;
         font-size: 1rem !important;
-        border-radius: 10px !important;
+        border-radius: 12px !important;
     }
 }
 
+/* Buttons */
 button {
-    border-radius: 10px !important;
+    border-radius: 12px !important;
     min-height: 44px !important;
 }
 
+/* Alerts */
 [data-testid="stAlert"] {
     border-radius: 12px !important;
 }
 
+/* Radio Buttons */
 div[role="radiogroup"] > label {
-    padding: 0.35rem 0;
+    padding: 0.4rem 0;
 }
+
 </style>
 """, unsafe_allow_html=True)
