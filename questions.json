@@ -1,0 +1,120 @@
+[
+  {
+    "question": "What is 25 + 17?",
+    "options": ["40", "42", "43", "45"],
+    "answer": "42",
+    "subject": "Mathematics"
+  },
+  {
+    "question": "What is 84 - 29?",
+    "options": ["53", "55", "57", "59"],
+    "answer": "55",
+    "subject": "Mathematics"
+  },
+  {
+    "question": "What is 12 × 6?",
+    "options": ["68", "72", "76", "84"],
+    "answer": "72",
+    "subject": "Mathematics"
+  },
+  {
+    "question": "What is 144 ÷ 12?",
+    "options": ["10", "11", "12", "14"],
+    "answer": "12",
+    "subject": "Mathematics"
+  },
+  {
+    "question": "What is the value of 9 × 8?",
+    "options": ["63", "72", "81", "64"],
+    "answer": "72",
+    "subject": "Mathematics"
+  },
+  {
+    "question": "What is 250 + 375?",
+    "options": ["615", "625", "635", "645"],
+    "answer": "625",
+    "subject": "Mathematics"
+  },
+  {
+    "question": "Choose the correct plural of 'Child'.",
+    "options": ["Childs", "Children", "Childes", "Childrens"],
+    "answer": "Children",
+    "subject": "English"
+  },
+  {
+    "question": "Which word is a noun?",
+    "options": ["Run", "Beautiful", "School", "Quickly"],
+    "answer": "School",
+    "subject": "English"
+  },
+  {
+    "question": "Which sentence is in the past tense?",
+    "options": [
+      "She writes a letter.",
+      "She wrote a letter.",
+      "She will write a letter.",
+      "She is writing a letter."
+    ],
+    "answer": "She wrote a letter.",
+    "subject": "English"
+  },
+  {
+    "question": "Choose the synonym of 'Happy'.",
+    "options": ["Sad", "Joyful", "Angry", "Weak"],
+    "answer": "Joyful",
+    "subject": "English"
+  },
+  {
+    "question": "What is the opposite of 'Tall'?",
+    "options": ["Long", "Short", "Big", "Wide"],
+    "answer": "Short",
+    "subject": "English"
+  },
+  {
+    "question": "Which word is a verb?",
+    "options": ["Book", "Run", "Blue", "Happy"],
+    "answer": "Run",
+    "subject": "English"
+  },
+  {
+    "question": "Which is the national animal of India?",
+    "options": ["Lion", "Elephant", "Tiger", "Peacock"],
+    "answer": "Tiger",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which planet is known as the Red Planet?",
+    "options": ["Venus", "Mars", "Jupiter", "Mercury"],
+    "answer": "Mars",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Who wrote the Indian National Anthem?",
+    "options": [
+      "Rabindranath Tagore",
+      "Mahatma Gandhi",
+      "Jawaharlal Nehru",
+      "Subhas Chandra Bose"
+    ],
+    "answer": "Rabindranath Tagore",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "How many days are there in a week?",
+    "options": ["5", "6", "7", "8"],
+    "answer": "7",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "What is the capital of India?",
+    "options": ["Mumbai", "Chennai", "New Delhi", "Kolkata"],
+    "answer": "New Delhi",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which bird is the national bird of India?",
+    "options": ["Parrot", "Peacock", "Crow", "Eagle"],
+    "answer": "Peacock",
+    "subject": "General Knowledge"
+  }
+]
